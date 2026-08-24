@@ -24,6 +24,16 @@ export const projects: Project[] = [
   { id: "p13", title: "The Verdigris Bath", category: "Residential", location: "Mumbai, India", year: "2023", image: "/images/projects/project-13.jpg", orientation: "landscape" },
   { id: "p14", title: "The Gilded Wet Room", category: "Residential", location: "Dubai, UAE", year: "2024", image: "/images/projects/project-14.jpg", orientation: "portrait" },
   { id: "p15", title: "The Garden Bath", category: "Residential", location: "London, UK", year: "2024", image: "/images/projects/project-15.jpg", orientation: "portrait" },
+  { id: "p16", title: "The Tufted Arch", category: "Commercial", location: "Mumbai, India", year: "2025", image: "/images/projects/project-16.jpg", orientation: "portrait" },
+  { id: "p17", title: "The Reception Suite", category: "Commercial", location: "Mumbai, India", year: "2025", image: "/images/projects/project-17.jpg", orientation: "portrait" },
+  { id: "p18", title: "The Demo Kitchen", category: "Commercial", location: "Mumbai, India", year: "2025", image: "/images/projects/project-18.jpg", orientation: "landscape" },
+  { id: "p19", title: "The Trophy Cabinet Boardroom", category: "Commercial", location: "Mumbai, India", year: "2025", image: "/images/projects/project-19.jpg", orientation: "portrait" },
+  { id: "p20", title: "The Branded Boardroom", category: "Commercial", location: "Mumbai, India", year: "2025", image: "/images/projects/project-20.jpg", orientation: "portrait" },
+  { id: "p21", title: "The Screening Room", category: "Commercial", location: "Mumbai, India", year: "2025", image: "/images/projects/project-21.jpg", orientation: "portrait" },
+  { id: "p22", title: "The Pantry Nook", category: "Commercial", location: "Mumbai, India", year: "2025", image: "/images/projects/project-22.jpg", orientation: "portrait" },
+  { id: "p23", title: "The Pantry Counter", category: "Commercial", location: "Mumbai, India", year: "2025", image: "/images/projects/project-23.jpg", orientation: "portrait" },
+  { id: "p24", title: "The Glass Entrance", category: "Commercial", location: "Mumbai, India", year: "2025", image: "/images/projects/project-24.jpg", orientation: "portrait" },
+  { id: "p25", title: "The Front Desk", category: "Commercial", location: "Mumbai, India", year: "2025", image: "/images/projects/project-25.jpg", orientation: "portrait" },
 ];
 
 export const studios = [

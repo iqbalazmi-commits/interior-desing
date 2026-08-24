@@ -19,7 +19,6 @@ const ProjectCard = forwardRef<
       onMouseLeave={() => setHover(false)}
       initial={{ opacity: 0, y: 24 }}
       animate={{ opacity: 1, y: 0 }}
-      exit={{ opacity: 0 }}
       transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
       className={`relative block w-full overflow-hidden text-left ${
         project.orientation === "portrait" ? "aspect-[3/4]" : "aspect-[4/3]"
