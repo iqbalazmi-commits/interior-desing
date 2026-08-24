@@ -6,12 +6,6 @@ import ContactForm from "@/components/ContactForm";
 import WhatsAppIcon from "@/components/icons/WhatsAppIcon";
 import { studios, contact } from "@/lib/data";
 
-const studioImages: Record<string, string> = {
-  mumbai: "/images/projects/project-11.jpg",
-  london: "/images/projects/project-09.jpg",
-  "middle-east": "/images/projects/project-14.jpg",
-};
-
 export default function Contact() {
   return (
     <>
@@ -79,7 +73,7 @@ export default function Contact() {
                 address={s.address}
                 phone={s.phone}
                 phoneHref={s.phoneHref}
-                image={studioImages[s.id]}
+                city={s.id as "mumbai" | "london" | "middle-east"}
               />
             </Reveal>
           ))}

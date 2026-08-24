@@ -1,4 +1,5 @@
 import { MapPin, Phone, CalendarDays } from "lucide-react";
+import CitySkyline from "@/components/CitySkyline";
 
 export default function StudioCard({
   name,
@@ -6,28 +7,21 @@ export default function StudioCard({
   address,
   phone,
   phoneHref,
-  image,
+  city,
 }: {
   name: string;
   established: string;
   address: string;
   phone?: string;
   phoneHref?: string;
-  image?: string;
+  city: "mumbai" | "london" | "middle-east";
 }) {
   return (
     <div className="group relative overflow-hidden border border-white/[0.07] bg-charcoal/40 transition-colors duration-500 hover:border-gold/40">
-      {image && (
-        <div className="relative h-56 w-full overflow-hidden">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={image}
-            alt={name}
-            className="h-full w-full object-cover transition-transform duration-[1.4s] ease-luxe group-hover:scale-110"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/20 to-transparent" />
-        </div>
-      )}
+      <div className="relative h-56 w-full overflow-hidden transition-transform duration-[1.4s] ease-luxe group-hover:scale-105">
+        <CitySkyline city={city} />
+        <div className="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/10 to-transparent" />
+      </div>
       <div className="p-8">
         <div className="flex items-center justify-between">
           <h3 className="font-serif text-2xl text-ivory">{name}</h3>
