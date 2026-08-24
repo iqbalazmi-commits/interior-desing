@@ -34,6 +34,11 @@ export const projects: Project[] = [
   { id: "p23", title: "The Pantry Counter", category: "Commercial", location: "Mumbai, India", year: "2025", image: "/images/projects/project-23.jpg", orientation: "portrait" },
   { id: "p24", title: "The Glass Entrance", category: "Commercial", location: "Mumbai, India", year: "2025", image: "/images/projects/project-24.jpg", orientation: "portrait" },
   { id: "p25", title: "The Front Desk", category: "Commercial", location: "Mumbai, India", year: "2025", image: "/images/projects/project-25.jpg", orientation: "portrait" },
+  { id: "p26", title: "The Bulb-Lit Pantry", category: "Commercial", location: "Govandi, Mumbai, India", year: "2026", image: "/images/projects/project-26.jpg", orientation: "portrait" },
+  { id: "p27", title: "The Rafter Detail", category: "Commercial", location: "Govandi, Mumbai, India", year: "2026", image: "/images/projects/project-27.jpg", orientation: "portrait" },
+  { id: "p28", title: "The Service Hall", category: "Commercial", location: "Govandi, Mumbai, India", year: "2026", image: "/images/projects/project-28.jpg", orientation: "portrait" },
+  { id: "p29", title: "The Fan-Lit Corridor", category: "Commercial", location: "Govandi, Mumbai, India", year: "2026", image: "/images/projects/project-29.jpg", orientation: "portrait" },
+  { id: "p30", title: "The Counter Joinery", category: "Commercial", location: "Govandi, Mumbai, India", year: "2026", image: "/images/projects/project-30.jpg", orientation: "portrait" },
 ];
 
 export const studios = [
