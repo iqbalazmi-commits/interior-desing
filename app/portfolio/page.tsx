@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 import Reveal from "@/components/Reveal";
@@ -8,21 +8,13 @@ import ProjectCard from "@/components/ProjectCard";
 import BeforeAfterSlider from "@/components/BeforeAfterSlider";
 import { projects, type Project } from "@/lib/data";
 
-const filters = ["All", "Residential", "Commercial", "Bespoke Spaces"] as const;
-
 export default function Portfolio() {
-  const [filter, setFilter] = useState<(typeof filters)[number]>("All");
   const [active, setActive] = useState<Project | null>(null);
-
-  const filtered = useMemo(
-    () => (filter === "All" ? projects : projects.filter((p) => p.category === filter)),
-    [filter]
-  );
 
   const goRelative = (dir: 1 | -1) => {
     if (!active) return;
-    const idx = filtered.findIndex((p) => p.id === active.id);
-    const next = filtered[(idx + dir + filtered.length) % filtered.length];
+    const idx = projects.findIndex((p) => p.id === active.id);
+    const next = projects[(idx + dir + projects.length) % projects.length];
     setActive(next);
   };
 
@@ -35,23 +27,10 @@ export default function Portfolio() {
             <h1 className="max-w-3xl font-serif text-5xl md:text-7xl leading-[1.02] text-ivory">
               Spaces We&rsquo;ve <span className="gold-text-gradient italic">Composed</span>
             </h1>
-          </Reveal>
-
-          <Reveal delay={0.1} className="mt-14 flex flex-wrap gap-3">
-            {filters.map((f) => (
-              <button
-                key={f}
-                data-cursor-hover
-                onClick={() => setFilter(f)}
-                className={`border px-6 py-2.5 text-xs uppercase tracking-[0.2em] transition-colors duration-300 ${
-                  filter === f
-                    ? "border-gold bg-gold text-obsidian"
-                    : "border-white/15 text-ivory/60 hover:border-gold/50 hover:text-gold"
-                }`}
-              >
-                {f}
-              </button>
-            ))}
+            <p className="mt-8 max-w-xl text-sm md:text-base leading-relaxed text-smoke">
+              A selection of residential interiors across our Mumbai, London,
+              and Dubai commissions.
+            </p>
           </Reveal>
         </div>
       </section>
@@ -60,7 +39,7 @@ export default function Portfolio() {
         <div className="container-lux">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             <AnimatePresence>
-              {filtered.map((p) => (
+              {projects.map((p) => (
                 <ProjectCard key={p.id} project={p} onOpen={setActive} />
               ))}
             </AnimatePresence>
