@@ -5,7 +5,6 @@ import { AnimatePresence, motion } from "framer-motion";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 import Reveal from "@/components/Reveal";
 import ProjectCard from "@/components/ProjectCard";
-import BeforeAfterSlider from "@/components/BeforeAfterSlider";
 import { projects, type Project } from "@/lib/data";
 
 export default function Portfolio() {
@@ -44,27 +43,6 @@ export default function Portfolio() {
               ))}
             </AnimatePresence>
           </div>
-        </div>
-      </section>
-
-      <section className="bg-graphite py-24 md:py-32">
-        <div className="container-lux">
-          <Reveal className="mb-14 max-w-2xl">
-            <p className="eyebrow mb-4">Process in Motion</p>
-            <h2 className="font-serif text-4xl md:text-5xl text-ivory">
-              From Concept to Composition
-            </h2>
-            <p className="mt-5 text-sm leading-relaxed text-smoke">
-              Drag the divider to see the transformation from initial
-              structure to fully realised, styled interior.
-            </p>
-          </Reveal>
-          <Reveal delay={0.1}>
-            <BeforeAfterSlider
-              before="/images/projects/project-06.jpg"
-              after="/images/projects/project-08.jpg"
-            />
-          </Reveal>
         </div>
       </section>
 
