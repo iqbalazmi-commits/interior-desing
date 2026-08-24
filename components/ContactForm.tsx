@@ -4,7 +4,7 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowRight, Check } from "lucide-react";
 
-const projectTypes = ["Residential", "Commercial", "Bespoke Spaces", "Corporate"];
+const projectTypes = ["Residential", "Commercial", "Government", "Bespoke Spaces", "Corporate"];
 
 export default function ContactForm() {
   const [submitted, setSubmitted] = useState(false);
