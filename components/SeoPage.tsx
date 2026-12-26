@@ -8,7 +8,7 @@ export type SeoSection={heading:string;paragraphs:string[]};
 export type SeoPageData={eyebrow:string;h1:string;intro:string;sections:SeoSection[];faqs:{q:string;a:string}[];related:{label:string;href:string}[];schemaName:string;url:string};
 
 export default function SeoPage({data}:{data:SeoPageData}){
- const schema={"@context":"https://schema.org","@type":"Service",name:data.schemaName,url:data.url,provider:{"@type":"LocalBusiness",name:"SpaceDesigning Limited",url:"https://www.spacedesigning.co.uk",telephone:"+44 7741 856782",address:{"@type":"PostalAddress",streetAddress:"Unit 19, 1-13 Adler Street",addressLocality:"London",postalCode:"E1 1EG",addressCountry:"GB"}},areaServed:{"@type":"City",name:"London"}};
+ const schema={"@context":"https://schema.org","@type":"Service",name:data.schemaName,url:data.url,provider:{"@type":"LocalBusiness",name:"SpaceDesigning Limited",url:"https://www.spacedesigning.co.uk",telephone:"+44 7741 856782",address:{"@type":"PostalAddress",streetAddress:"Unit 19, 1-13 Adler Street",addressLocality:"London",postalCode:"E1 1EG",addressCountry:"GB"}},areaServed:["London","Manchester","Birmingham","Leeds","Liverpool","Bristol","Edinburgh","Glasgow","Cardiff","Sheffield","Newcastle","Nottingham"].map(name=>({"@type":"City",name}))};
  const faqSchema={"@context":"https://schema.org","@type":"FAQPage",mainEntity:data.faqs.map(f=>({"@type":"Question",name:f.q,acceptedAnswer:{"@type":"Answer",text:f.a}}))};
  return (<>
   <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema)}} />
@@ -24,6 +24,10 @@ export default function SeoPage({data}:{data:SeoPageData}){
    <h2 className="font-serif text-4xl md:text-5xl text-ivory mb-8">{s.heading}</h2>
    {s.paragraphs.map(p=><p key={p.slice(0,40)} className="mb-6 text-sm md:text-base leading-relaxed text-smoke">{p}</p>)}
   </Reveal></div></section>))}
+  <section className="bg-graphite py-20 md:py-28"><div className="container-lux max-w-4xl"><Reveal>
+   <p className="eyebrow mb-4">Areas We Serve</p><h2 className="font-serif text-4xl md:text-5xl text-ivory mb-8">Working Across Major UK Cities</h2>
+   <p className="mb-6 text-sm md:text-base leading-relaxed text-smoke">Based in London, SpaceDesigning works on residential and commercial interior projects across the United Kingdom, including Manchester, Birmingham, Leeds, Liverpool, Bristol, Edinburgh, Glasgow, Cardiff, Sheffield, Newcastle and Nottingham. For projects outside London we agree site visits, design reviews and installation coordination in advance, so clients in every major UK city receive the same considered, end-to-end service.</p>
+  </Reveal></div></section>
   <section className="bg-obsidian py-20 md:py-28"><div className="container-lux max-w-4xl"><Reveal>
    <p className="eyebrow mb-4">Questions</p><h2 className="font-serif text-4xl md:text-5xl text-ivory mb-10">Frequently Asked Questions</h2>
    {data.faqs.map(f=>(<div key={f.q} className="border-t border-white/[0.08] py-7"><h3 className="font-serif text-xl text-ivory mb-3">{f.q}</h3><p className="text-sm leading-relaxed text-smoke">{f.a}</p></div>))}
