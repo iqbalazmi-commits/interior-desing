@@ -18,7 +18,9 @@ export default function Footer() {
             <p className="mt-6 max-w-sm text-sm leading-relaxed text-smoke">
               An international interior and spatial design studio, curating
               bespoke luxury environments across India, the United Kingdom,
-              and the Middle East since 2015.
+              and the Middle East since 2015. In the UK we work in London
+              and major cities including Manchester, Birmingham, Leeds,
+              Liverpool, Bristol, Edinburgh, Glasgow and Cardiff.
             </p>
             <div className="mt-7 flex items-center gap-4">
               <a
