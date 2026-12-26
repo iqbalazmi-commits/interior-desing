@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "Contact Interior Designers in London | SpaceDesigning", description: "Contact SpaceDesigning luxury interior designers in London for residential, commercial and turnkey projects. Book a consultation today.", alternates: { canonical: "https://www.spacedesigning.co.uk/contact" } };
 import { Mail, Instagram } from "lucide-react";
 import Reveal from "@/components/Reveal";
 import GlobalMap from "@/components/GlobalMap";

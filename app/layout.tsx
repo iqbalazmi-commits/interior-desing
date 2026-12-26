@@ -23,9 +23,10 @@ const body = Jost({
 });
 
 export const metadata: Metadata = {
-  title: "SpaceDesigning Limited — Bespoke Spatial & Interior Design",
-  description:
-    "SpaceDesigning Limited is an international interior and spatial design studio operating across India, the United Kingdom, and the Middle East. Curating global luxury since 2015.",
+  metadataBase: new URL("https://www.spacedesigning.co.uk"),
+  title: "Luxury Interior Designer in London | SpaceDesigning",
+  description: "SpaceDesigning creates bespoke luxury homes and commercial interiors in London. Residential, commercial and turnkey design. Book a consultation.",
+  alternates: { canonical: "https://www.spacedesigning.co.uk" },
 };
 
 export default function RootLayout({
