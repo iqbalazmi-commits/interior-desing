@@ -46,6 +46,10 @@ export default function Services() {
         </div>
       </section>
 
+      <section className="bg-obsidian pb-28"><div className="container-lux"><Reveal><p className="eyebrow mb-4">London Services</p><h2 className="font-serif text-4xl md:text-5xl text-ivory mb-10">Explore Interior Design in London</h2><div className="flex flex-wrap gap-4">
+        {[["Interior Designer in London","/interior-designer-london"],["Residential Interior Design","/services/residential-interior-design-london"],["Commercial Interior Design","/services/commercial-interior-design-london"],["Turnkey Design & Build","/services/turnkey-design-build-london"],["Bespoke Furniture & Joinery","/services/bespoke-furniture-joinery-london"]].map(([label,href])=>(<Link key={href} href={href} className="border border-white/15 px-6 py-3 text-xs uppercase tracking-[0.18em] text-ivory hover:border-gold hover:text-gold">{label}</Link>))}
+      </div></Reveal></div></section>
+
       <section className="bg-graphite py-28 md:py-36">
         <div className="container-lux">
           <Reveal className="mb-20 max-w-2xl">

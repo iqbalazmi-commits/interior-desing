@@ -7,7 +7,7 @@ export default function Footer() {
   return (
     <footer className="relative border-t border-white/[0.06] bg-obsidian pt-20 pb-10">
       <div className="container-lux">
-        <div className="grid grid-cols-1 lg:grid-cols-5 gap-14 mb-16">
+        <div className="grid grid-cols-1 lg:grid-cols-6 gap-14 mb-16">
           <div className="lg:col-span-2">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
@@ -18,7 +18,9 @@ export default function Footer() {
             <p className="mt-6 max-w-sm text-sm leading-relaxed text-smoke">
               An international interior and spatial design studio, curating
               bespoke luxury environments across India, the United Kingdom,
-              and the Middle East since 2015.
+              and the Middle East since 2015. In the UK we work in London
+              and major cities including Manchester, Birmingham, Leeds,
+              Liverpool, Bristol, Edinburgh, Glasgow and Cardiff.
             </p>
             <div className="mt-7 flex items-center gap-4">
               <a
@@ -82,6 +84,13 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
+            </ul>
+          </div>
+
+          <div>
+            <p className="eyebrow mb-5">London Services</p>
+            <ul className="space-y-3 text-sm">
+              {[["Interior Designer London","/interior-designer-london"],["Residential Design","/services/residential-interior-design-london"],["Commercial Design","/services/commercial-interior-design-london"],["Turnkey Design & Build","/services/turnkey-design-build-london"],["Bespoke Joinery","/services/bespoke-furniture-joinery-london"]].map(([label,href])=>(<li key={href}><Link href={href} className="text-ivory/60 hover:text-gold transition-colors duration-300">{label}</Link></li>))}
             </ul>
           </div>
 
