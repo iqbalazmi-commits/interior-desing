@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "Interior Design Services in London | SpaceDesigning", description: "Residential, commercial, turnkey and bespoke furniture interior design services in London by SpaceDesigning. Book a consultation.", alternates: { canonical: "https://www.spacedesigning.co.uk/services" } };
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import Reveal from "@/components/Reveal";

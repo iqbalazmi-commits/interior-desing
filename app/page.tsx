@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "Luxury Interior Designer in London | SpaceDesigning", description: "SpaceDesigning creates bespoke luxury homes and commercial interiors in London. Residential, commercial and turnkey design. Book a consultation.", alternates: { canonical: "https://www.spacedesigning.co.uk" } };
 import Link from "next/link";
 import { ArrowDown, ArrowRight } from "lucide-react";
 import Hero3D from "@/components/Hero3D";
@@ -29,10 +31,11 @@ export default function Home() {
             Mumbai · London · Middle East
           </p>
           <h1 className="max-w-4xl font-serif text-[13vw] leading-[0.95] text-ivory sm:text-[9vw] md:text-[6.4vw] lg:text-[5.2vw]">
-            Curating <span className="gold-text-gradient italic">Global</span>
+            Luxury Interior <span className="gold-text-gradient italic">Designers</span>
             <br />
-            Luxury
+            in London
           </h1>
+          <p className="mt-4 text-xs uppercase tracking-[0.3em] text-gold">Curating Global Luxury</p>
           <p className="mt-8 max-w-md text-sm md:text-base leading-relaxed text-smoke">
             Bespoke spatial and interior design for residences, commercial
             environments, and private spaces — crafted across three

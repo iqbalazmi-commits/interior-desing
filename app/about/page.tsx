@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "Interior Design Studio London & Mumbai | About SpaceDesigning", description: "Meet SpaceDesigning, a luxury interior design studio in London and Mumbai creating bespoke residential and commercial spaces since 2015.", alternates: { canonical: "https://www.spacedesigning.co.uk/about" } };
 import Reveal from "@/components/Reveal";
 import StatsCounter from "@/components/StatsCounter";
 
