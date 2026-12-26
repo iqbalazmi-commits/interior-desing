@@ -27,7 +27,12 @@ export const metadata: Metadata = {
   title: "Luxury Interior Designer in London | SpaceDesigning",
   description: "SpaceDesigning creates bespoke luxury homes and commercial interiors in London. Residential, commercial and turnkey design. Book a consultation.",
   alternates: { canonical: "https://www.spacedesigning.co.uk" },
-  verification: { google: "2pGAnGYaJoYyb9oHU_ThWBSjItCwwZno_-zsW44QJNo" },
+  verification: {
+    google: [
+      "2pGAnGYaJoYyb9oHU_ThWBSjItCwwZno_-zsW44QJNo",
+      "eRMfsqZPIKC3ZMTd0Stgl31zPaRi-S_JErif2N3DrCk",
+    ],
+  },
 };
 
 export default function RootLayout({
